@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects — VINLAY</title>
-<meta name="description" content="VINLAY research projects: R001 biomechanical midsole engineering, R002 Chicago logistics, R003 energy systems resilience.">
+<meta name="description" content="VINLAY research projects: R001 biomechanical midsole engineering, R002 Chicago logistics, R003 energy systems resilience; plus open-source platforms PowerDash and Airline Network Optimization.">
 <meta property="og:title" content="Projects — VINLAY">
-<meta property="og:description" content="VINLAY research projects: R001 biomechanical midsole engineering, R002 Chicago logistics, R003 energy systems resilience.">
+<meta property="og:description" content="VINLAY research projects: R001 biomechanical midsole engineering, R002 Chicago logistics, R003 energy systems resilience; plus open-source platforms PowerDash and Airline Network Optimization.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,8 +28,18 @@
   <p class="eyebrow" style="font-size:15px;font-weight:500;color:#4338ca;margin-bottom:16px">PROJECTS</p>
   <h1 style="margin:0;font-size:clamp(36px,4.4vw,60px);line-height:1.08;max-width:860px">Research in progress, <span class="grad">shown as it stands.</span></h1>
   <p class="lede">Every VINLAY project starts from a real question. Here is what we are working on, in priority order, and exactly where each one is.</p></div></section>
-<section class="wrap" style="padding-top:72px;padding-bottom:40px">
-  <div class="row" style="margin-bottom:14px"><p class="eyebrow" style="margin:0">VINLAY-R001 · HEALTHCARE &amp; LIFE SCIENCES</p><span class="pill">ACTIVE · LEAD PROJECT</span></div>
+<section class="wrap" style="padding-top:72px;padding-bottom:40px" id="platforms"><p class="eyebrow">PLATFORMS</p><h2 class="h2" style="margin-bottom:12px">Working software</h2>
+  <p style="margin:0 0 32px;max-width:760px;font-size:17px;color:#3b4570">Open-source optimization platforms built by co-founder Daniel Ajuzie. Both are working code that runs locally with Docker; the source is public on GitHub under the MIT license.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:28px">
+  <article class="card"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px"><p class="mono" style="font-size:13px;font-weight:600;letter-spacing:.14em;color:#4f46e5">ENERGY &amp; INFRASTRUCTURE</p><span class="pill" style="background:#fff;">OPEN SOURCE</span></div>
+<h3 style="font-size:24px">PowerDash</h3><p>Electricity market analytics with battery dispatch optimization. It tracks real-time and day-ahead prices across ERCOT, MISO, CAISO and PJM, and schedules battery charging to balance arbitrage revenue against grid carbon intensity.</p><p style="font-size:15px;color:#1e1b4b"><span style="font-weight:600">Built with:</span> Python, convex optimization (CVXPY), FastAPI, Dash.</p><div class="tags"><span>Optimization</span><span>Energy markets</span><span>Carbon-aware</span></div>
+<p style="margin-top:20px"><a class="btn ghost" href="https://github.com/dcajuzie/PowerDASH" target="_blank" rel="noopener">View on GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></article>
+  <article class="card"><div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px"><p class="mono" style="font-size:13px;font-weight:600;letter-spacing:.14em;color:#4f46e5">OPERATIONS &amp; LOGISTICS</p><span class="pill" style="background:#fff;">OPEN SOURCE</span></div>
+<h3 style="font-size:24px">Airline Network Optimization</h3><p>An operations research dashboard for airline fleet and network planning. It models route economics, fleet utilization and emissions from public flight data, and compares mixed-integer programming against heuristic methods.</p><p style="font-size:15px;color:#1e1b4b"><span style="font-weight:600">Built with:</span> Python, mixed-integer programming (Gurobi), NetworkX, Streamlit.</p><div class="tags"><span>Optimization</span><span>Network design</span><span>Fleet planning</span></div>
+<p style="margin-top:20px"><a class="btn ghost" href="https://github.com/dcajuzie/airline-optimization-platform" target="_blank" rel="noopener">View on GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></article>
+  </div></section>
+<section class="wrap" style="padding-top:40px;padding-bottom:40px">
+  <div class="row" style="margin-bottom:14px"><p class="eyebrow" style="margin:0">VINLAY-R001 · HEALTHCARE &amp; LIFE SCIENCES</p><span class="pill">ACTIVE · RESEARCH</span></div>
   <article style="border-radius:8px;border:2px solid #4f46e5;background:#fff;overflow:hidden">
     <div style="background:linear-gradient(180deg,#f5f7ff 0%,#eef0ff 100%);border-bottom:1px solid rgba(79,70,229,.14)"><svg viewBox="0 0 1200 330" style="width:100%;height:auto;display:block" role="img" aria-label="Illustration: side view of an athletic midsole with an internal lattice and stiffness gradient. Ground reaction forces push up at the heel and forefoot, and a load path runs up toward the knee.">
 <defs><pattern id="mGrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#4f46e5" stroke-opacity=".07"/></pattern>
